@@ -165,9 +165,9 @@ npm run dev
 
 ## Deployment Links
 
-- **Frontend Live**: (To be deployed)
-- **Backend Live**: (To be deployed)
-- **GitHub Repository**: (Link to your repo)
+- **Frontend Live**: https://data-access-control-management-system-ae796k9m0.vercel.app
+- **Backend Live**: https://data-access-control-management-system-mkuy.onrender.com
+- **GitHub Repository**: https://github.com/varshavenkatesan/data-access-control-management-system
 
 ## Environment Variables
 
